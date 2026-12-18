@@ -22,6 +22,7 @@
   "carts": [
     { "prefix": "H", "label": "H車", "kind": "student" },
     { "prefix": "A", "label": "A車", "kind": "student" },
+    { "prefix": "B", "label": "B車", "kind": "student" },
     { "prefix": "I", "label": "I車", "kind": "student" },
     { "prefix": "J", "label": "J車", "kind": "student" },
     { "prefix": "K", "label": "K車", "kind": "student" },
